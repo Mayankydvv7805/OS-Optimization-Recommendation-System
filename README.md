@@ -124,14 +124,6 @@ http://localhost:8501
 - Historical performance tracking.
 - Advanced analytics and visualization.
 
-## 👨‍💻 Developer
-
-**Mayank Yadav**
-
-B.Tech – Computer Science Engineering (AI & ML)
-
-GitHub: [Mayankydvv7805](https://github.com/Mayankydvv7805)
-
 ## 📜 License
 
 This project is developed for educational and academic purposes.
